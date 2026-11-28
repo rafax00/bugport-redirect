@@ -13,7 +13,7 @@
       "exploiting-http-parsers-inconsistencies": "/articles/exploiting-http-parsers-inconsistencies/"
     };
     var slug = location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
-    var target = NEW + (posts[slug] || "/");
+    var target = NEW + (Object.prototype.hasOwnProperty.call(posts, slug) ? posts[slug] : "/");
     location.replace(target);
   })();
 </script>
