@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to rafaxlabs.com</title>
+<meta name="robots" content="noindex">
+<script>
+  (function () {
+    var NEW = "https://rafaxlabs.com";
+    var posts = {
+      "auxclickjacking": "/articles/auxclickjacking/",
+      "influxdb-nosql-injection": "/articles/influxdb-nosql-injection/",
+      "exploiting-http-parsers-inconsistencies": "/articles/exploiting-http-parsers-inconsistencies/"
+    };
+    var slug = location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
+    var target = NEW + (posts[slug] || "/");
+    location.replace(target);
+  })();
+</script>
+</head>
+<body>
+<p>This blog moved to <a href="https://rafaxlabs.com/">rafaxlabs.com</a>.</p>
+</body>
+</html>
